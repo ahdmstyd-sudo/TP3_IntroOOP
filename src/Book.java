@@ -20,16 +20,16 @@ public class Book {
 	 // 4. Parameterized Constructor ( with validation )
 	 public Book ( String title , String author , double price , int year ) {
 	 // Use setters to reuse validation logic
-	 setTitle ( title ) ;
-	 setAuthor ( author );
-	 setPrice ( price ) ;
-	 setYear ( year ) ;
-	 bookCount ++;
+		 setTitle ( title ) ;
+		 setAuthor ( author );
+		 setPrice ( price ) ;
+		 setYear ( year ) ;
+		 bookCount ++;
 	 }
 	
 	 // 5. Copy Constructor
 	 public Book ( Book other ) {
-	 this ( other . title , other . author , other . price , other . year ) ;
+		 this ( other . title , other . author , other . price , other . year ) ;
 	 }
 	
 	 // 6. Getters
@@ -57,37 +57,37 @@ public class Book {
 	 }
 	
 	 public void setPrice ( double price ) {
-	if ( price > 0) {
-	this . price = price ;
-	 } else {
-	 System . out . println (" Invalid price . Must be > 0.") ;
-	 }
+		 if ( price > 0) {
+			 this . price = price ;
+		 } else {
+			 System . out . println (" Invalid price . Must be > 0.") ;
+		 }
 	 }
 	
 	 public void setYear ( int year ) {
-	 if ( year >= 1400 && year <= 2026) {
-	 this . year = year ;
-	 } else {
-	 System . out . println (" Invalid year . Must be between 1400 and 2026. ") ;
-	 }
+		 if ( year >= 1400 && year <= 2026) {
+			 this . year = year ;
+		 } else {
+			 System . out . println (" Invalid year . Must be between 1400 and 2026. ") ;
+		 }
 	 }
 	
 	 // 8. Behavior
 	 public void displayInfo () {
 		 System . out . println (" Title : " + title ) ;
 		 System . out . println (" Author : " + author ) ;
-	 System . out . println (" Price : " + price + " DA") ;
-	 System . out . println (" Year : " + year ) ;
-	 System . out . println (" ---------------------------") ;
+		 System . out . println (" Price : " + price + " DA") ;
+		 System . out . println (" Year : " + year ) ;
+		 System . out . println (" ---------------------------") ;
 	 }
 	
 	  // 9. Behavior with logic
 	 public boolean isRecent () {
-	 return year >= 2020;
+		 return year >= 2020;
 	 }
 	 // 10. Static behavior
 	 public static void resetCounter () {
-	 bookCount = 0;
-	 System . out . println (" Book counter has been reset .") ;
+		 bookCount = 0;
+	 	System . out . println (" Book counter has been reset .") ;
 	 }
  }
