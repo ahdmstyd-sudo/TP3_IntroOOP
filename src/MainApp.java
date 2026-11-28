@@ -8,10 +8,10 @@ public class MainApp {
 			
 			 // B. Create book2 via the DEFAULT constructor + setters
 			 Book book2 = new Book () ;
-			 //book2 . setTitle (" Effective Java ") ;
-			 //book2 . setAuthor (" Joshua Bloch ") ;
-			 //book2 . setPrice (4500.0) ;
-			 //book2 . setYear (2018) ;
+			 book2 . setTitle (" Effective Java ") ;
+			 book2 . setAuthor (" Joshua Bloch ") ;
+			 book2 . setPrice (4500.0) ;
+			 book2 . setYear (2018) ;
 			
 			 // C. Display book
 			 System . out . println (" === Book 1 === ") ;
