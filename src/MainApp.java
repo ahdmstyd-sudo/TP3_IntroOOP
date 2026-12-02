@@ -41,7 +41,7 @@ public class MainApp {
 			 System . out . println ("\n === Book 3 ( copy of Book 1) === ") ;
 			 book3 . displayInfo () ;
 			//task 2
-			  Book book4 = new Book (" Shadow slave ", " Guiltythree ", 5000.0 ,2027 ,300) ;
+			  Book book4 = new Book (" Shadow slave ", " Guiltythree ", 5000.0 ,2027 ,400) ;
 			//task 3
 			 book4.displayInfo();
 			 book4.setpages(0);

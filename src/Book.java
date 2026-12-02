@@ -86,6 +86,12 @@ public class Book {
 			 System . out . println (" Invalid page . must be > 0. ") ;
 		 }
 	 }
+	 //task 4
+	 public boolean isLongBook(){
+		if (pages > 300){
+			return true;
+		}else {return false;}
+	 }
 	
 	 // 8. Behavior
 	 public void displayInfo () {
@@ -94,9 +100,10 @@ public class Book {
 		 System . out . println (" Price : " + price + " DA") ;
 		 System . out . println (" Year : " + year ) ;
 		 System . out . println (" pages : " + pages ) ;
+		 System . out . println (title + " is Longe ? : " + isLongBook() ) ;
 		 System . out . println (" ---------------------------") ;
 	 }
-	
+	 
 	  // 9. Behavior with logic
 	 public boolean isRecent () {
 		 return year >= 2020;
