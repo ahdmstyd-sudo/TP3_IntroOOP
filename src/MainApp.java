@@ -4,14 +4,14 @@ public class MainApp {
 	public static void main(String[] args) {
 			
 			 // A. Create book1 via the PARAMETERIZED constructor
-			 Book book1 = new Book (" Clean Code ", " Robert C. Martin ", 3200.0 ,2008) ;
+			 Book book1 = new Book (" Clean Code ", " Robert C. Martin ", 3200.0 ,2008 ,3) ;
 			 // B. Create book2 via the DEFAULT constructor + setters
 			 Book book2 = new Book () ;
 			 book2 . setTitle (" Effective Java ") ;
 			 book2 . setAuthor (" Joshua Bloch ") ;
 			 book2 . setPrice (4500.0) ;
 			 book2 . setYear (2018) ;
-			
+
 			 // C. Display book
 			 System . out . println (" === Book 1 === ") ;
 			 book1 . displayInfo () ;
@@ -24,6 +24,7 @@ public class MainApp {
 			 book1 . setYear (1200) ; // Invalid year
 			 book1 . setTitle (""); // Invalid title
 			 book1 . setAuthor ( null ) ; // Invalid author
+			 book1 . setpages(-100); // Invalid pages
 			
 			 // E. Valid changes should be accepted
 			 book1 . setPrice (2900.0) ; // Accepted
@@ -39,8 +40,17 @@ public class MainApp {
 			 book3 . setTitle (" Clean Code (2 nd Edition )") ;
 			 System . out . println ("\n === Book 3 ( copy of Book 1) === ") ;
 			 book3 . displayInfo () ;
-			
+			//task 2
+			  Book book4 = new Book (" Shadow slave ", " Guiltythree ", 5000.0 ,2027 ,300) ;
+			//task 3
+			 book4.displayInfo();
+			 book4.setpages(0);
+			 book4.displayInfo();
+			 book4.setpages(10);
+			 book4.displayInfo();
+			 book4.setpages(2050);
+			 book4.displayInfo();
 			 // H. Static counter
 			 System . out . println (" Total books created : " + Book . getBookCount ()) ;
-			 }
+	}
 }
