@@ -5,7 +5,6 @@ public class MainApp {
 			
 			 // A. Create book1 via the PARAMETERIZED constructor
 			 Book book1 = new Book (" Clean Code ", " Robert C. Martin ", 3200.0 ,2008) ;
-			
 			 // B. Create book2 via the DEFAULT constructor + setters
 			 Book book2 = new Book () ;
 			 book2 . setTitle (" Effective Java ") ;

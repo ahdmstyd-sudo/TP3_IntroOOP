@@ -5,6 +5,7 @@ public class Book {
 	 private String author ;
 	 private double price ;
 	 private int year ;
+	 private int pages;
 	
 	 // 2. Static Attribute ( shared by all objects )
 	 private static int bookCount = 0;
@@ -15,6 +16,7 @@ public class Book {
 		 this . author = " Unknown ";
 		 this . price = 1.0;
 		 this . year = 2026;
+		 this . pages = 1000;
 		 bookCount ++;
 	 }
 	 // 4. Parameterized Constructor ( with validation )
@@ -38,6 +40,7 @@ public class Book {
 	 public double getPrice () { return price ; }
 	 public int getYear () { return year ; }
 	 public static int getBookCount () { return bookCount ; }
+	 public int getpages () { return pages ; }
 
 	 // 7. Setters with Validation
 	 public void setTitle ( String title ) {
@@ -71,6 +74,13 @@ public class Book {
 			 System . out . println (" Invalid year . Must be between 1400 and 2026. ") ;
 		 }
 	 }
+	 public void setpages ( int pages ) {
+		 if (pages > 0) {
+			 this . pages = pages ;
+		 } else {
+			 System . out . println (" Invalid page . must be > 0. ") ;
+		 }
+	 }
 	
 	 // 8. Behavior
 	 public void displayInfo () {
@@ -78,6 +88,7 @@ public class Book {
 		 System . out . println (" Author : " + author ) ;
 		 System . out . println (" Price : " + price + " DA") ;
 		 System . out . println (" Year : " + year ) ;
+		 System . out . println (" pages : " + pages ) ;
 		 System . out . println (" ---------------------------") ;
 	 }
 	
