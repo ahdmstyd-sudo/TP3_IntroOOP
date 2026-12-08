@@ -50,7 +50,7 @@ public class MainApp {
 			 book4.displayInfo();
 			 book4.setpages(2050);
 			 book4.displayInfo();
-			 // H. Static counter
+			 
 			 System . out . println (" Total books created : " + Book . getBookCount ()) ;
 	}
 }
